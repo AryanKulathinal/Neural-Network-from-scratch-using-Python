@@ -1,0 +1,1 @@
+ # prediction=np.argmax(prediction,axis=1)
